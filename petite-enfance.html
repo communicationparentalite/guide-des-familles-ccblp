@@ -39,6 +39,7 @@
 
         .pmi-logo img {
             width: 100px;
+            height: auto;
             flex-shrink: 0;
         }
 
@@ -245,11 +246,11 @@
             <div class="container">
                 <!-- Bannière -->
                 <div class="section-header">
-                    <img src="petite_enfance_page-000.png" alt="Petite enfance">
+                    <img src="petite_enfance_page-000.png" alt="">
                 </div>
                 <h2 class="section-title">Petite enfance (0-5 ans)</h2>
 
-               <p class="quote">"J'avance à mon propre rythme et je développe toutes mes facultés en même temps : pour moi, tout est langage, corps, jeu, expérience." - Charte nationale pour l'accueil du jeune enfant</p>
+               <p class="quote">« J'avance à mon propre rythme et je développe toutes mes facultés en même temps : pour moi, tout est langage, corps, jeu, expérience. » — Charte nationale pour l'accueil du jeune enfant</p>
 
                 <!-- ===== ACCORDÉON ===== -->
                 <div class="accordion">
@@ -301,65 +302,68 @@
                             <span class="accordion-icon">+</span>
                         </button>
                         <div class="accordion-body">
-                            <div class="short-text">
-                                <p>Le territoire dispose de deux structures d'accueil collectif labélisées "éveil et signes" avec un agrément délivré par la PMI. Elles accueillent des enfants âgés de 10 semaines à 4 ans révolus.</p>
-                            </div>
-                            <button class="read-more-btn">Lire la suite</button>
-                            <div class="full-text">
-
-                                <!-- ===== BRIARE ===== -->
-                                <div class="accueil-collectif-wrapper">
-                                    <div class="sub-accordion-header" onclick="toggleSubAccordion('briare')">
-                                        <span>Crèche - Multi-accueil Briare "Frimousses de Loire"</span>
-                                        <span id="briare-icon" class="sub-accordion-icon">+</span>
-                                    </div>
-                                    <div id="briare-content" class="sub-accordion-body">
-                                        <img src="petite_enfance_page-003.png" alt="Multi-accueil Briare" style="width:100%; border-radius:8px; margin-bottom:1rem; box-shadow:var(--shadow-sm); cursor:pointer;">
-                                        <p><strong>30 places</strong> réparties en 2 sections<br>
-                                        12 bébés/moyens + 18 moyens/grands</p>
-                                        <p><strong>Âge :</strong> 3 mois - 4 ans</p>
-                                        <p><strong>📍 Adresse :</strong> Pôle Petite Enfance, 39 avenue Yver Bapterosses, Briare</p>
-                                        <p>📞 <a href="tel:0238313862">02 38 31 38 62</a><br>
-                                        📧 <a href="mailto:multiaccueil.briare@cc-berryloirepuisaye.fr">multiaccueil.briare@cc-berryloirepuisaye.fr</a></p>
-                                        <p><strong>Horaires :</strong> Lun-Ven 7h30-18h30</p>
-                                    </div>
+                            <!-- ✅ Bouton remis dans un wrapper .text pour cohérence avec les autres sections -->
+                            <div class="text">
+                                <div class="short-text">
+                                    <p>Le territoire dispose de deux structures d'accueil collectif labélisées "éveil et signes" avec un agrément délivré par la PMI. Elles accueillent des enfants âgés de 10 semaines à 4 ans révolus.</p>
                                 </div>
+                                <button class="read-more-btn">Lire la suite</button>
+                                <div class="full-text">
 
-                                <!-- ===== CHÂTILLON ===== -->
-                                <div class="accueil-collectif-wrapper">
-                                    <div class="sub-accordion-header" onclick="toggleSubAccordion('chatillon')">
-                                        <span>Crèche - Multi-accueil Châtillon-sur-Loire "Frimousses de Loire"</span>
-                                        <span id="chatillon-icon" class="sub-accordion-icon">+</span>
-                                    </div>
-                                    <div id="chatillon-content" class="sub-accordion-body">
-                                        <img src="petite_enfance_page-004.png" alt="Multi-accueil Châtillon" style="width:100%; border-radius:8px; margin-bottom:1rem; box-shadow:var(--shadow-sm); cursor:pointer;">
-                                        <p><strong>16 places</strong> (âge mélangé)</p>
-                                        <p><strong>Âge :</strong> 3 mois - 4 ans</p>
-                                        <p><strong>📍 Adresse :</strong> Centre Médico-social, 1 rue de la Boyaudière, Châtillon-sur-Loire</p>
-                                        <p>📞 <a href="tel:0238311525">02 38 31 15 25</a><br>
-                                        📧 <a href="mailto:multiaccueil.chatillon@cc-berryloirepuisaye.fr">multiaccueil.chatillon@cc-berryloirepuisaye.fr</a></p>
-                                        <p><strong>Horaires :</strong> Lun-Ven 7h00-18h00</p>
-
-                                        <!-- ===== CARTE VIDÉO VERS YOUTUBE ===== -->
-                                        <div style="margin-top: 1.5rem;">
-                                            <a href="https://www.youtube.com/watch?v=I1MwcckqkuA"
-                                               target="_blank"
-                                               rel="noopener"
-                                               class="video-link-card"
-                                               aria-label="Voir la vidéo du Multi-accueil de Châtillon-sur-Loire sur YouTube">
-                                                <img src="https://img.youtube.com/vi/I1MwcckqkuA/maxresdefault.jpg"
-                                                     onerror="this.onerror=null;this.src='https://img.youtube.com/vi/I1MwcckqkuA/hqdefault.jpg';"
-                                                     alt="Multi-accueil de Châtillon-sur-Loire">
-                                                <span class="play-btn" aria-hidden="true">
-                                                    <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-                                                </span>
-                                            </a>
-                                            <p class="video-caption">Découvrez le Multi-accueil de Châtillon-sur-Loire en vidéo</p>
-                                            <p class="video-credit">Film réalisé par <a href="https://romainbeaumont.com" target="_blank" rel="noopener">Romain Beaumont, photographe industriel</a></p>
+                                    <!-- ===== BRIARE ===== -->
+                                    <div class="accueil-collectif-wrapper">
+                                        <div class="sub-accordion-header" onclick="toggleSubAccordion('briare')" role="button" tabindex="0">
+                                            <span>Crèche - Multi-accueil Briare "Frimousses de Loire"</span>
+                                            <span id="briare-icon" class="sub-accordion-icon">+</span>
+                                        </div>
+                                        <div id="briare-content" class="sub-accordion-body">
+                                            <img src="petite_enfance_page-003.png" alt="Multi-accueil Briare" style="width:100%; border-radius:8px; margin-bottom:1rem; box-shadow:var(--shadow-sm);">
+                                            <p><strong>30 places</strong> réparties en 2 sections<br>
+                                            12 bébés/moyens + 18 moyens/grands</p>
+                                            <p><strong>Âge :</strong> 10 semaines - 4 ans</p>
+                                            <p><strong>📍 Adresse :</strong> Pôle Petite Enfance, 39 avenue Yver Bapterosses, Briare</p>
+                                            <p>📞 <a href="tel:0238313862">02 38 31 38 62</a><br>
+                                            📧 <a href="mailto:multiaccueil.briare@cc-berryloirepuisaye.fr">multiaccueil.briare@cc-berryloirepuisaye.fr</a></p>
+                                            <p><strong>Horaires :</strong> Lun-Ven 7h30-18h30</p>
                                         </div>
                                     </div>
-                                </div>
 
+                                    <!-- ===== CHÂTILLON ===== -->
+                                    <div class="accueil-collectif-wrapper">
+                                        <div class="sub-accordion-header" onclick="toggleSubAccordion('chatillon')" role="button" tabindex="0">
+                                            <span>Crèche - Multi-accueil Châtillon-sur-Loire "Frimousses de Loire"</span>
+                                            <span id="chatillon-icon" class="sub-accordion-icon">+</span>
+                                        </div>
+                                        <div id="chatillon-content" class="sub-accordion-body">
+                                            <img src="petite_enfance_page-004.png" alt="Multi-accueil Châtillon" style="width:100%; border-radius:8px; margin-bottom:1rem; box-shadow:var(--shadow-sm);">
+                                            <p><strong>16 places</strong> (âge mélangé)</p>
+                                            <p><strong>Âge :</strong> 3 mois - 4 ans</p>
+                                            <p><strong>📍 Adresse :</strong> Centre Médico-social, 1 rue de la Boyaudière, Châtillon-sur-Loire</p>
+                                            <p>📞 <a href="tel:0238311525">02 38 31 15 25</a><br>
+                                            📧 <a href="mailto:multiaccueil.chatillon@cc-berryloirepuisaye.fr">multiaccueil.chatillon@cc-berryloirepuisaye.fr</a></p>
+                                            <p><strong>Horaires :</strong> Lun-Ven 7h00-18h00</p>
+
+                                            <!-- ===== CARTE VIDÉO VERS YOUTUBE ===== -->
+                                            <div style="margin-top: 1.5rem;">
+                                                <a href="https://www.youtube.com/watch?v=I1MwcckqkuA"
+                                                   target="_blank"
+                                                   rel="noopener"
+                                                   class="video-link-card"
+                                                   aria-label="Voir la vidéo du Multi-accueil de Châtillon-sur-Loire sur YouTube">
+                                                    <img src="https://img.youtube.com/vi/I1MwcckqkuA/maxresdefault.jpg"
+                                                         onerror="this.onerror=null;this.src='https://img.youtube.com/vi/I1MwcckqkuA/hqdefault.jpg';"
+                                                         alt="Multi-accueil de Châtillon-sur-Loire">
+                                                    <span class="play-btn" aria-hidden="true">
+                                                        <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                                    </span>
+                                                </a>
+                                                <p class="video-caption">Découvrez le Multi-accueil de Châtillon-sur-Loire en vidéo</p>
+                                                <p class="video-credit">Film réalisé par <a href="https://romainbeaumont.com" target="_blank" rel="noopener">Romain Beaumont, photographe industriel</a></p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
                             </div>
                             <div class="print-select-row">
                                 <label class="print-checkbox-wrapper">
@@ -383,14 +387,14 @@
                             <button class="read-more-btn">Lire la suite</button>
                             <div class="full-text">
                                 <div class="mam-logo-wrapper">
-                                    <img src="petite_enfance_mam_labussiere_logo.svg.svg" alt="Rayons de Soleil" loading="lazy">
+                                    <img src="petite_enfance_mam_labussiere_logo.svg" alt="Rayons de Soleil" loading="lazy">
                                 </div>
                                 <div class="subsection">
                                     <h4>MAM "Rayons de Soleil" - La Bussière</h4>
                                     <p>Deux assistantes maternelles agréées par la PMI vous accueillent du lundi au vendredi dans un local refait à neuf et adapté à un petit groupe d'enfants.</p>
                                     <p><strong>📍 Adresse :</strong> 11, route d'Escrignelles, 45230 LA BUSSIÈRE</p>
                                     <p><strong>👥 Contacts :</strong><br>
-                                    Fixe : 📞 <a href="tel:0234399705">02 34 39 97 05</a><br>     
+                                    Fixe : 📞 <a href="tel:0234399705">02 34 39 97 05</a><br>
                                     Nathalie Depardieu : 📞 <a href="tel:0650153575">06 50 15 35 75</a><br>
                                     Julie Aufrère : 📞 <a href="tel:0659765709">06 59 76 57 09</a><br>
                                     📧 <a href="mailto:rayonsdesoleil11re@gmail.com">rayonsdesoleil11re@gmail.com</a></p>
@@ -468,11 +472,29 @@
                                     </div>
                                 </div>
                                 <div class="photo-gallery">
-                                    <img src="Marelle Briare.png" alt="Marelle Briare" loading="lazy">
-                                    <img src="Marelle Ouzouer.png" alt="Marelle Ouzouer" loading="lazy">
-                                    <img src="Marelle Chatillon.png" alt="Marelle Chatillon" loading="lazy">
+                                    <img src="Marelle Briare.png" alt="Marelle de Briare" loading="lazy">
+                                    <img src="Marelle Ouzouer.png" alt="Marelle d'Ouzouër-sur-Trézée" loading="lazy">
+                                    <img src="Marelle Chatillon.png" alt="Marelle de Châtillon-sur-Loire" loading="lazy">
                                 </div>
                                 <p style="margin-top:1.5rem;">📧 <a href="mailto:laep@cc-berryloirepuisaye.fr">laep@cc-berryloirepuisaye.fr</a> - 📞 <a href="tel:0238367873">02 38 36 78 73</a></p>
+
+                                <!-- ===== ✅ CARTE VIDÉO VERS YOUTUBE (LA MARELLE) - CORRIGÉE ===== -->
+                                <div style="margin-top: 1.5rem;">
+                                    <a href="https://youtu.be/W19gCWVIs8U"
+                                       target="_blank"
+                                       rel="noopener"
+                                       class="video-link-card"
+                                       aria-label="Voir la vidéo de La Marelle sur YouTube">
+                                        <img src="https://img.youtube.com/vi/W19gCWVIs8U/maxresdefault.jpg"
+                                             onerror="this.onerror=null;this.src='https://img.youtube.com/vi/W19gCWVIs8U/hqdefault.jpg';"
+                                             alt="La Marelle">
+                                        <span class="play-btn" aria-hidden="true">
+                                            <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                        </span>
+                                    </a>
+                                    <p class="video-caption">Découvrez La Marelle en vidéo</p>
+                                    <p class="video-credit">Film réalisé par <a href="https://romainbeaumont.com" target="_blank" rel="noopener">Romain Beaumont, photographe industriel</a></p>
+                                </div>
                             </div>
                             <div class="print-select-row">
                                 <label class="print-checkbox-wrapper">
@@ -505,7 +527,7 @@
                                         <p>Selon les consultations, vous pourrez rencontrer :<br>
                                         - une infirmière puéricultrice ou une auxiliaire de puériculture <strong>pour échanger et obtenir des conseils</strong> pour votre enfant (0-6 ans)<br>
                                         - un médecin pour le <strong>suivi médical</strong> de votre enfant</p>
-                                        <img src="Consultations PMI.jpg" alt="PMI Consultations" style="width:100%; border-radius:8px; margin:0.8rem 0; cursor:pointer;">
+                                        <img src="Consultations PMI.jpg" alt="Consultations PMI" style="width:100%; border-radius:8px; margin:0.8rem 0; cursor:pointer;">
                                         <p><strong>Consultation médicale :</strong><br>
                                         • 1er lundi de 9h00 à 17h00<br>
                                         • 3ème lundi du mois de 9h00 à 13h00<br>
